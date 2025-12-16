@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///D:/Documents/CODING/Website/GSAP/block-reveal-page-transition/src/app/gateway/page.js"],"sourcesContent":["export default function Gateway() {\n  return (\n    <section>\n      <div className=\"section-bg\">\n        <img src=\"/bg_2.jpg\" alt=\"\" />\n      </div>\n      <div className=\"section-header\">\n        <h1>Gateway</h1>\n      </div>\n    </section>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,8OAAC;;0BACC,8OAAC;gBAAI,WAAU;0BACb,cAAA,8OAAC;oBAAI,KAAI;oBAAY,KAAI;;;;;;;;;;;0BAE3B,8OAAC;gBAAI,WAAU;0BACb,cAAA,8OAAC;8BAAG;;;;;;;;;;;;;;;;;AAIZ"}}]
+}
